@@ -1,0 +1,522 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: rgb(244, 245, 247);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    font-size: 90px;
+
+}
+
+p{
+    font-size: 20px;
+    color: rgb(177, 175, 173);
+    padding-top: 30px;
+}
+
+ /* header*/
+
+header {
+    height: 100vh;
+    position: relative;
+}
+
+video {
+    object-fit: cover;
+    height: 100vh;
+    width: 100%;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.direction-column {
+    flex-direction: column;
+}
+
+nav {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    padding: 0 20px;
+    top: 30px;
+    left: 6%;
+
+    div {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    img {
+        width: 100px;
+    }
+
+
+    button {
+        background-color: transparent;
+        border: 1px solid white;
+        padding: 40px 20px;
+        height: 30px;
+        align-items: center;
+        color: aliceblue;
+        gap: 10px;
+        font-size: 25px;
+    }
+}
+
+.hero {
+    gap: 50px;
+    position: absolute;
+    top: 200px;
+    left: 25%;
+
+    h1 {
+        font-size: 100px;
+    }
+
+    p {
+        font-size: 20px;
+        color: rgb(190, 192, 194);
+    }
+}
+
+.qr-code {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    border: 1px solid grey;
+    background-color: transparent;
+    gap: 20px;
+    z-index: 9;
+
+    img {
+        width: 100px;
+    }
+
+    .downlod-heading{
+        font-size: 20px;
+    }
+
+}
+
+/*text section*/
+
+.text-section{
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    margin: 100px 0;
+}
+
+.text-section div{
+    width: 50%;
+    font-size: 90px;
+}
+
+
+/*Desreve section*/
+
+.deserve-section{
+    margin: 100px 0;
+    flex-direction: column;
+    align-items: center;
+}
+
+.deserve-section div{
+    width: 60%;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    gap: 50px;
+
+    h1{
+        font-size: 90px;
+    }
+
+    p{
+        font-size: 20px;
+        color: rgb(75, 76, 77);
+    }
+}
+
+/*Credit Card*/
+
+.credit-card{
+    margin: 100px 0;
+    position: relative;
+    border-top: 1px solid rgb(97, 96, 95);
+    border-bottom: 1px solid rgb(97, 96, 95);
+    
+    div{
+        position: absolute;
+        left: 10rem;
+        width: 50%;
+        padding: 40px 0;
+    }
+
+    video{
+        height: 27rem;
+    }
+}
+
+/*upgrad section*/
+
+.upgrade-section{
+    margin: 100px 0;
+    padding: 20px 100px;
+}
+
+ swiper-container {
+      width: 100%;
+      height: 500px;
+      margin-top: 100px;
+    }
+
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 1px solid #5d5a5a;
+    }
+
+    swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: relative;
+    }
+
+    .card{
+        position: absolute;
+        top: 60px;
+        left: 30px;
+
+        h3{
+            font-size: 30px;
+            padding: 20px 0;
+        }
+    }
+
+    .card-img{
+        width: 200px;
+    }
+
+    .card button{
+        position: absolute;
+        background-color: transparent;
+        border: 1px solid #7d7b7b;
+        padding: 10px 20px;
+        color: #fff;
+        left: 10px;
+    }
+
+    .desktop-view{
+        display: block;
+    }
+    .mobile-view{
+        display: none;
+    }
+
+
+    /*feel odds fall section*/
+
+    .feel-odd-fall-section{
+        margin: 100px 0;
+        position: relative;
+
+        div{
+            position: absolute;
+            top: 200px;
+            left: 300px;
+            width: 60%;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            
+        }
+    }
+
+
+    /*safe data section*/
+
+    .safe-data-section{
+        margin: 80px 0;
+        height: 100vh;
+        position: relative;
+
+        img{
+            width: 100px;
+            margin-bottom: 40px;
+        }
+        
+
+        div{
+            position: absolute;
+            width: 50%;
+            left: 400px;
+            top: 50px;
+            text-align: center;
+        }
+
+        h1{
+            font-size: 40px;
+            padding: 20px 0;
+            color: #5d5a5a;
+        }
+    }
+
+    /*Not evryone get it*/
+
+    .everyone-get-section{
+        margin: 100px 0;
+        background-image: url("./card_bg_img/cta-fold-final_bg.webp");
+        /* background-position: center; */
+        background-size: cover;
+        height: 100vh;
+        position: relative;
+
+        .container{
+            position: absolute;
+            top: 100px;
+            right: 10px;
+            width: 45%;
+        }
+    }
+
+    .qr-code2 {
+    justify-content: space-between;
+    align-items: center;
+    width: 300px;
+    padding: 20px;
+    border: 1px solid grey;
+    background-color: transparent;
+    gap: 10px;
+    z-index: 9;
+
+    img {
+        width: 100px;
+    }
+
+    .downlod-heading{
+        font-size: 20px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    h1{
+        font-size: 40px;
+    }
+
+    p{
+        font-size: 15px;
+    }
+
+    /* header*/
+    nav {
+
+        div {
+            flex-direction: row;
+        }
+
+        img {
+            width: 50px;
+        }
+
+        h2 {
+            font-size: 20px;
+        }
+
+
+        button {
+            border: none;
+
+            h3 {
+                display: none;
+            }
+        }
+    }
+
+    .hero {
+        left: 12%;
+        align-items: center;
+
+
+        h1 {
+            font-size: 30px;
+        }
+
+        p {
+            font-size: 17px;
+            color: rgb(190, 192, 194);
+        }
+    }
+
+    video {
+        position: relative;
+    }
+
+
+    .qr-code {
+        position: absolute;
+        bottom: 40px;
+        left: 60px;
+        width: 70%;
+
+
+        br {
+            display: none;
+        }
+
+        h1 {
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        img {
+            display: none;
+        }
+
+    }
+
+    /*text section*/
+
+    .text-section div{
+    width: 80%;
+    font-size: 30px;
+}
+
+/*desreve section*/
+
+.deserve-section div{
+    width: 80%;
+
+
+    h1{
+        font-size: 30px;
+    }
+
+    p{
+        font-size: 15px;
+        color: rgb(75, 76, 77);
+    }
+}
+
+/*Credit Card*/
+
+.credit-card{
+    position: relative;
+    
+    div{
+        position: absolute;
+        left: 1rem;
+        width: 90%;
+        z-index: 9;
+        padding: 10px 0;
+    }
+
+    video{
+        height: 15rem;
+
+    }
+}
+
+/*upgrad section*/
+
+.upgrade-section{
+    
+    padding: 20px 20px;
+}
+
+swiper-container{
+    height: 400px;
+}
+
+
+.desktop-view{
+        display: none;
+    }
+    .mobile-view{
+        display: block;
+    }
+
+
+     /*feel odds fall section*/
+
+    .feel-odd-fall-section{
+        position: relative;
+
+        div{
+            position: absolute;
+            top: 200px;
+            left: 30px;
+            width: 80%;
+
+            
+        }
+    }
+
+
+     /*safe data section*/
+
+    .safe-data-section{
+        position: relative;
+
+        img{
+            width: 70px;
+            margin-bottom: 20px;
+        }
+        
+
+        div{
+            position: absolute;
+            width: 90%;
+            left: 20px;
+            top: 30px;
+        }
+
+        h1{
+            font-size: 20px;
+
+        }
+    }
+
+
+    /*Not evryone get it*/
+
+    .everyone-get-section{
+        position: relative;
+        
+        background-image: url("./card_bg_img/cta-fold-final_mobile_bg.jpeg");
+
+        .container{
+            position: absolute;
+            top: 350px;
+            left: 30px;
+            width: 80%;
+            text-align: center;
+        }
+    }
+
+    .qr-code2{
+        display: none;
+    }
+}
